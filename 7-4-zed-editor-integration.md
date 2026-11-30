@@ -41,7 +41,7 @@ The extension structure is defined by `editors/zed/tc-eng-extension/extension.to
 ```toml
 id = "tc-eng"
 name = "TransCompilator English (.eng)"
-version = "0.1.0-alpha-preview"
+version = "0.2.0-alpha-preview"
 schema_version = 1
 
 [language_servers.tc-lsp]

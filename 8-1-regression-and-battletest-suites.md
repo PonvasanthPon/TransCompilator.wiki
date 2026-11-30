@@ -30,6 +30,10 @@ This page details the verification infrastructure and test suites backing TransC
 
 Sources: `[crates/tc-semantics/tests/battletest_conv_regressions.rs:1-20]`, `[crates/tc-cli/tests/human_english_battletest.rs:1-18]`
 
+### 0.2.0 MBT and hardening suites
+
+The `0.2.0-alpha-preview` release adds the 1,000/1,000 LeetCode MBT corpus, the Novel-Page Silhouette Gate, native 2D grid regressions, empty-collection and bounds tests, UTF-8/Link Grammar crash guards, and 10,000-input native/LSP/WASM fuzz sweeps. The full native suite is **1,113 tests**.
+
 ---
 
 ## Convergence and Permanent Regression Suites

@@ -28,7 +28,16 @@ The following files were used as context for generating this wiki page:
 
 TransCompilator (`tc_r1`) is a deterministic, zero-ML compiler family whose source language is structured human language `[README.md:1-25]`. Rather than relying on probabilistic models, embeddings, or heuristic guesses, `tc_r1` recovers computational intent through deterministic grammar and lexical analysis, lowers that intent into a typed intermediate representation (`Core-7 IR`), and emits static native executables or executes them via a reference interpreter `[README.md:21-36]`. 
 
-The current implementation (`0.1.0-alpha-preview`) uses English as its source language, an acyclic nine-crate `std`-only Rust workspace with zero external crates (`Cargo.lock`), zero network access, and zero machine learning dependencies `[README.md:21-26, AGENTS.md:8-13]`.
+The current implementation (`0.2.0-alpha-preview`) uses English as its source language, an acyclic nine-crate `std`-only Rust workspace with zero external crates (`Cargo.lock`), zero network access, and zero machine learning dependencies `[README.md:21-26, AGENTS.md:8-13]`.
+
+### 0.2.0-alpha-preview highlights
+
+The current preview adds a WebAssembly PWA playground, native 2D grid prose, and a fully public 1,000-program corpus:
+
+- **Playground:** `web/tc-wasm` runs verified Core-7 IR in WebAssembly with `tc_highlight` novel typography, a strict seven-color editorial palette, an offline Service Worker, an About essay, `llms.txt`, and Schema.org JSON-LD.
+- **Writer prose:** unindented loops, recursive prose with shared state, natural `List`/`String`/`Map`/`Bitwise` operations, and native grids such as `The grid is a 3 by 3 grid of zeros.` with `cell row, col of grid` access.
+- **Verification:** **1,000 / 1,000** novel-prose LeetCode programs (`#0001–#1379`), **1,113** native tests, three-way `tc interp` == static ELF64 == `tc_wasm.wasm` parity, and 10,000-input native/LSP/WASM adversarial fuzzing.
+- **Dependency shape:** still exactly nine local `tc-*` packages, zero external crates, zero network calls, and no models.
 
 ```mermaid
 graph TD

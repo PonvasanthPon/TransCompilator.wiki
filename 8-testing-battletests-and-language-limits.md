@@ -22,7 +22,7 @@ The following files were used as context for generating this wiki page:
 
 ## Purpose and Scope
 
-This page provides a high-level overview of the verification strategy implemented in `tc_r1`, encompassing regression corpora, parity checks, semantic and grammar audits, and documented architectural language limits [README.md:135-152](). `tc_r1` maintains a rigorous test posture consisting of over a thousand verified tests, headless protocol validations, differential IR interpreters, and explicit architectural constraint boundaries. 
+This page provides a high-level overview of the verification strategy implemented in `tc_r1`, encompassing regression corpora, parity checks, semantic and grammar audits, and documented architectural language limits [README.md:135-152](). `tc_r1` maintains a rigorous test posture consisting of 1,113 native tests, headless protocol validations, differential IR interpreters, and explicit architectural constraint boundaries. 
 
 For detailed breakdowns of test suites and limit catalogs, refer to the child pages:
 - [Regression and Battletest Suites](8-1-regression-and-battletest-suites)
